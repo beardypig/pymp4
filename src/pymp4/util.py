@@ -22,7 +22,7 @@ from pymp4.exceptions import BoxNotFound
 log = logging.getLogger(__name__)
 
 
-class BoxUtil(object):
+class BoxUtil:
     @classmethod
     def first(cls, box, type_):
         if box.type == type_:
