@@ -30,7 +30,7 @@ class PrefixedIncludingSize(Subconstruct):
     __slots__ = ["name", "lengthfield", "subcon"]
 
     def __init__(self, lengthfield, subcon):
-        super(PrefixedIncludingSize, self).__init__(subcon)
+        super().__init__(subcon)
         self.lengthfield = lengthfield
 
     def _parse(self, stream, context, path):
@@ -799,7 +799,7 @@ ContainerBoxLazy = LazyBound(lambda ctx: ContainerBox)
 
 class TellMinusSizeOf(Subconstruct):
     def __init__(self, subcon):
-        super(TellMinusSizeOf, self).__init__(subcon)
+        super().__init__(subcon)
         self.flagbuildnone = True
 
     def _parse(self, stream, context, path):
